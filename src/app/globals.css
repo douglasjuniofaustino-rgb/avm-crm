@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F7F8FA;
+  --bg-sidebar: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --border-subtle: #E5E7EB;
+  --text-primary: #18181B;
+  --text-secondary: #52525B;
+  --accent: #7C3AED;
+}
+
+.dark {
+  --bg-canvas: #09090B;
+  --bg-sidebar: #101012;
+  --bg-card: #18181B;
+  --border-subtle: #27272A;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --accent: #8B5CF6;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
